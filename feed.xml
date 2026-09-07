@@ -5,8 +5,26 @@
     <link>https://andrewporcelli1.github.io/matter-agent-picks-feed/</link>
     <description>A bounded, agent-curated reading feed for Andrew's Matter Inbox.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Sep 2026 12:33:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Sep 2026 03:29:18 +0000</lastBuildDate>
     <atom:link href="https://andrewporcelli1.github.io/matter-agent-picks-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>4 engineering patterns behind the strongest AI Agents Challenge submissions</title>
+      <link>https://developers.googleblog.com/en/4-engineering-patterns-behind-the-strongest-ai-agents-challenge-submissions/</link>
+      <guid isPermaLink="false">pick_21defc573bfd</guid>
+      <pubDate>Mon, 07 Sep 2026 03:29:09 +0000</pubDate>
+      <dc:creator>Sergio Villani</dc:creator>
+      <category>Ai-agents</category>
+      <description>Summary: Google analyzes strong AI Agents Challenge submissions and identifies four practical patterns: bidirectional MCP for agent-to-agent tool sharing, asynchronous event buses for parallel execution, unified validation schemas across fallback models, and tiered routing to manage inference costs. Why it matters for Andrew: This is a high-signal blueprint for Andrew’s multi-agent system and agentic councils: event-driven coordination, strict validation schemas, and tiered routing are more durable than fragile prompt-chain orchestration. Lane: Ai-agents. Agent relevance score: 95/100.</description>
+    </item>
+    <item>
+      <title>Codex as a platform: build on the open agent harness</title>
+      <link>https://developers.openai.com/blog/codex-as-a-platform</link>
+      <guid isPermaLink="false">pick_adc2fb98c295</guid>
+      <pubDate>Mon, 07 Sep 2026 03:29:00 +0000</pubDate>
+      <dc:creator>Nicolas Bonamy, Derrick Choi</dc:creator>
+      <category>Ai-agents</category>
+      <description>Summary: OpenAI explains the open-source Codex execution harness behind its CLI, IDE, and desktop workflows, including app-server for persistent conversations, streamed events, sandbox and approval policies, and MCP tool orchestration. Why it matters for Andrew: This is a concrete architectural reference for Andrew’s personal-agent runtime: it shows how to decouple stateful conversation loops, approval boundaries, and tool orchestration from application logic while preserving inspectable control. Lane: Ai-agents. Agent relevance score: 92/100.</description>
+    </item>
     <item>
       <title>4 engineering patterns behind the strongest AI Agents Challenge submissions</title>
       <link>https://developers.googleblog.com/4-engineering-patterns-behind-the-strongest-ai-agents-challenge-submissions/</link>
