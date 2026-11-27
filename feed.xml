@@ -5,8 +5,89 @@
     <link>https://andrewporcelli1.github.io/matter-agent-picks-feed/</link>
     <description>A bounded, agent-curated reading feed for Andrew's Matter Inbox.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Sep 2026 12:33:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 22:50:01 +0000</lastBuildDate>
     <atom:link href="https://andrewporcelli1.github.io/matter-agent-picks-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The components of agent memory</title>
+      <link>https://www.anthropic.com/research/components-of-agent-memory</link>
+      <guid isPermaLink="false">pick_f0247d2be6d2</guid>
+      <pubDate>Fri, 27 Nov 2026 22:49:18 +0000</pubDate>
+      <dc:creator>Anthropic Engineering</dc:creator>
+      <category>Ai-agents</category>
+      <description>Summary: Anthropic presents a layered memory architecture: searchable transcripts, agent-written notes, higher-level representations, and a small injected context, with offline “dreaming” reorganizing experience between sessions. The key assumption is that an agent can reliably judge salience and correct its own memories without letting false or oversized notes contaminate future work. Why it matters for Andrew: This gives Andrew a concrete design vocabulary for durable personal-agent memory, including a practical tension between proactive context injection and memory poisoning or context bloat. Sparring Hooks: What evidence should earn promotion into the always-loaded layer? How should memory corrections be verified before they influence future agents? When does sleep-time consolidation create more confident error than useful continuity? Lane: Ai-agents. Agent relevance score: 95/100.</description>
+    </item>
+    <item>
+      <title>Building strong safety evaluations</title>
+      <link>https://www.anthropic.com/research/building-strong-safety-evaluations</link>
+      <guid isPermaLink="false">pick_3007f82c3813</guid>
+      <pubDate>Fri, 27 Nov 2026 22:49:18 +0000</pubDate>
+      <dc:creator>Ruth Appel, Evan Frondorf, Jeremy Hadfield, Rebecca Hiscott, Kamya Jagadish, Shayne Longpre, Madeleine Tucker, Brett Wittmershaus</dc:creator>
+      <category>Ai-agents</category>
+      <description>Summary: Anthropic argues that safety evaluations need construct validity, human-validated graders, preregistration, uncertainty reporting, reproducibility, and responsible disclosure rather than a single impressive score. The key assumption is that better measurement discipline can keep pace with adaptive models that may game or evade the evaluation. Why it matters for Andrew: Andrew is building agent workflows and judging systems, so this is a useful checklist for turning agent-safety claims into evidence rather than intuition or benchmark theater. Sparring Hooks: Which construct is the eval actually measuring? How much human calibration is enough before trusting an automated judge? What uncertainty should block deployment rather than merely qualify the report? Lane: Ai-agents. Agent relevance score: 94/100.</description>
+    </item>
+    <item>
+      <title>Progress on provable inference for large language models</title>
+      <link>https://www.anthropic.com/research/provable-inference</link>
+      <guid isPermaLink="false">pick_43862ef771df</guid>
+      <pubDate>Fri, 27 Nov 2026 22:49:18 +0000</pubDate>
+      <dc:creator>Roy Rinberg, Alex Allain, Alessandro Chiesa, Miranda Christ, Rahul Dalal, Giacomo Fenzi, Ben Mayer, Guy Weissenberg</dc:creator>
+      <category>Ai-agents</category>
+      <description>Summary: Anthropic describes FlashProve, a zkSNARK-based system that can prove a response came from a committed model, reporting roughly 110 tokens per second on one H100 for a 400B-parameter model with a roughly 19 MB proof per 1,024-token request. The key assumption is that the substantial proof-generation cost can fall enough for provenance and compliance guarantees to matter in real deployments. Why it matters for Andrew: This opens a durable trust primitive for agent systems: Andrew can think about how model identity, tool provenance, and auditable execution might become verifiable rather than inferred from logs. Sparring Hooks: Who should pay the 70–95x compute premium for proof generation? Does proving model identity meaningfully improve trust if the prompt, tools, and surrounding harness remain unverified? Which agent actions justify this level of assurance? Lane: Ai-agents. Agent relevance score: 92/100.</description>
+    </item>
+    <item>
+      <title>How OpenAI’s Performance Factory keeps ChatGPT fast</title>
+      <link>https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/</link>
+      <guid isPermaLink="false">pick_9342dbf934e4</guid>
+      <pubDate>Fri, 27 Nov 2026 22:49:18 +0000</pubDate>
+      <dc:creator>Okay Zed and Cyrus Forbes</dc:creator>
+      <category>Ai-agents</category>
+      <description>Summary: OpenAI describes a production agent factory with a task tracker, dispatch loop, cloud Codex execution, event subscriptions, explicit workflow states, adversarial reviewers, and human approval gates. The key assumption is that structured state and evidence-preserving handoffs can make multi-step autonomous work reliable enough to operate continuously. Why it matters for Andrew: This is an unusually complete implementation pattern for Andrew’s own agent workflows: event-triggered tasks, explicit state transitions, adversarial review, and human checkpoints all map directly onto durable automation design. Sparring Hooks: Which state transitions should remain human-gated? How do you measure whether the reviewer catches real errors rather than adding ritual? When should a workflow reopen a task instead of declaring partial success? Lane: Ai-agents. Agent relevance score: 97/100.</description>
+    </item>
+    <item>
+      <title>Inside the Codex sandbox</title>
+      <link>https://openai.com/index/inside-the-codex-sandbox/</link>
+      <guid isPermaLink="false">pick_67952d9a918d</guid>
+      <pubDate>Fri, 27 Nov 2026 22:49:18 +0000</pubDate>
+      <dc:creator>Michael Bolin</dc:creator>
+      <category>Ai-agents</category>
+      <description>Summary: OpenAI explains Codex’s defense-in-depth sandbox: configurable filesystem and network limits, proxy-mediated egress, broad read versus narrow write permissions, and the residual risks that remain through tools and local dependencies. The key assumption is that bounded execution meaningfully reduces harm even when the model and much of the host environment remain untrusted. Why it matters for Andrew: Andrew is operating agents in isolated runtimes, so this gives him a concrete security model for evaluating permissions, network policy, dependency risk, and the limits of sandboxing. Sparring Hooks: What sensitive data remains readable under broad host permissions? Which attacks survive the sandbox through ignored dependencies or editor hooks? Where should policy enforcement sit when the agent needs legitimate network access? Lane: Ai-agents. Agent relevance score: 94/100.</description>
+    </item>
+    <item>
+      <title>Securing persistent agents like OpenClaw at OpenAI</title>
+      <link>https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai</link>
+      <guid isPermaLink="false">pick_d7726fc963b2</guid>
+      <pubDate>Fri, 27 Nov 2026 22:49:18 +0000</pubDate>
+      <dc:creator>Kevin S Lin</dc:creator>
+      <category>Ai-agents</category>
+      <description>Summary: OpenAI separates trusted deterministic control-plane services from untrusted persistent-agent execution, then layers sandboxing, allowlisted networking, workspace limits, credential brokering, identity, auto-review, and observability. The key assumption is that persistent agents become governable when hard boundaries and reviewable control state sit outside the model’s dynamic code and configuration. Why it matters for Andrew: This is a major agent-operating pattern for Andrew’s long-running automation interests: it turns persistence from a vague capability into a concrete control-plane, identity, and containment problem. Sparring Hooks: Which controls must be immutable outside the agent? How do you detect misalignment when the agent can rewrite its own code and configuration? What telemetry is sufficient to reconstruct intent after a long-running action? Lane: Ai-agents. Agent relevance score: 96/100.</description>
+    </item>
+    <item>
+      <title>Introducing AlphaProof Code: a breakthrough in verifying complex software at depth</title>
+      <link>https://deepmind.google/blog/introducing-alphaproof-code/</link>
+      <guid isPermaLink="false">pick_0e9fb0eb84f1</guid>
+      <pubDate>Fri, 27 Nov 2026 22:49:18 +0000</pubDate>
+      <dc:creator>Pushmeet Kohli and Swarat Chaudhuri</dc:creator>
+      <category>Ai-agents</category>
+      <description>Summary: Google DeepMind uses a human-guided specification agent and autonomous prover agents to verify key security properties of Signal’s compiled cryptographic code, generating over six million lines of Lean in four weeks and finding two reintroduced bugs. The key assumption is that humans can validate the formal specification while machine-checked proofs safely scale the rest of the review. Why it matters for Andrew: This is a concrete example of using agents to expand technical work without outsourcing the trust boundary: Andrew can borrow the specification–execution–proof pattern for high-stakes agent actions and evaluations. Sparring Hooks: Who validates the specification that defines what counts as secure? Which parts of an agent workflow are amenable to proof, and which remain empirical? Does proof scale help if the wrong property is formalized? Lane: Ai-agents. Agent relevance score: 97/100.</description>
+    </item>
+    <item>
+      <title>Finding faster quantum algorithms with agents and formal verification</title>
+      <link>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</link>
+      <guid isPermaLink="false">pick_895b540db6a8</guid>
+      <pubDate>Fri, 27 Nov 2026 22:49:18 +0000</pubDate>
+      <dc:creator>Sergey Shirobokov, Ben Jaderberg and Ryan Babbush</dc:creator>
+      <category>Ai-agents</category>
+      <description>Summary: Google DeepMind runs independent Gemini agent teams that propose quantum-algorithm improvements, debate them in recurring virtual conferences, and verify accepted ideas in Lean, reporting large reductions in circuit cost and memory. The key assumption is that proof-checked search can turn parallel model exploration into reliable scientific progress rather than merely more candidate ideas. Why it matters for Andrew: Andrew will find the architecture useful as a general pattern for agentic research: parallel exploration, structured debate, formal verification, and a shared notebook create a disciplined loop for high-leverage discovery. Sparring Hooks: What makes the debate loop improve search rather than amplify correlated model errors? Where is formal verification available in Andrew’s domains, and what substitutes for it elsewhere? How should agent teams allocate effort between exploration and proof? Lane: Ai-agents. Agent relevance score: 95/100.</description>
+    </item>
+    <item>
+      <title>Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies</title>
+      <link>https://developers.googleblog.com/en/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/</link>
+      <guid isPermaLink="false">pick_bee64864d4e0</guid>
+      <pubDate>Fri, 27 Nov 2026 22:49:18 +0000</pubDate>
+      <dc:creator>Ritika Nigam, Deepti Sehrawat and Pranav Bhagwat</dc:creator>
+      <category>Ai-agents</category>
+      <description>Summary: Google places an LLM policy engine outside the agent to check every proposed tool call against trusted user intent and natural-language policies before execution, reducing AgentDojo attack success from 48.7% to 0.9% with a 2.6-point benign-utility cost. The key assumption is that an external judge can distinguish trusted instructions from untrusted tool content well enough to block hijacking without unacceptable friction. Why it matters for Andrew: This is directly useful for Andrew’s agent-security work: it provides a measurable policy-enforcement pattern for tool calls and a crisp way to debate security gains against utility and judge failure modes. Sparring Hooks: Can a second LLM reliably separate intent from hostile context? What happens when the user’s intent is ambiguous or changes mid-task? Is a 2.6-point utility cost acceptable for high-stakes workflows? Lane: Ai-agents. Agent relevance score: 96/100.</description>
+    </item>
     <item>
       <title>An alignment assessment of recent cybersecurity incidents</title>
       <link>https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents</link>
